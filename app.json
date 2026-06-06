@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Central de Missões",
+    "slug": "central-missoes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "centralmissoes",
+    "splash": {
+      "backgroundColor": "#0a0e1a"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0e1a"
+      }
+    },
+    "plugins": ["expo-router"]
+  }
+}
