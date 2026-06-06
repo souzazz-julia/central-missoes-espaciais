@@ -1,0 +1,13 @@
+INTEGRANTES:
+- Julia Lopes de Souza - RM 566557
+- (preencher nome) - RM (preencher)
+- (preencher nome) - RM (preencher)
+
+TURMA: 2CCPX
+
+LINK DO GITHUB: https://github.com/souzazz-julia/central-missoes-espaciais
+
+==============================================
+
+Projeto: Central de Monitoramento de Missões Espaciais
+Disciplina: Cross-Platform Application Development
